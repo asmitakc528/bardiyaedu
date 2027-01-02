@@ -117,7 +117,7 @@ export default function Academics() {
 
         <div className="mt-12 text-center">
           <Button variant="primary" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            Schedule a Campus Visit
+            Schedule a School Visit
           </Button>
         </div>
       </section>

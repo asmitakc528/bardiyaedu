@@ -6,7 +6,7 @@ import { apiClient } from '../api/client'
 
 const steps = [
   { step: '1', title: 'Enquiry', desc: 'Submit the online admission enquiry form.' },
-  { step: '2', title: 'Campus Visit', desc: 'Visit our campus and meet the admission team.' },
+  { step: '2', title: 'School Visit', desc: 'Visit our school and meet the admission team.' },
   { step: '3', title: 'Registration', desc: 'Complete the registration formalities.' },
   { step: '4', title: 'Admission Confirmation', desc: 'Confirm admission and pay the fees.' },
 ]
