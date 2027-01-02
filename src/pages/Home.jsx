@@ -37,7 +37,7 @@ export default function Home() {
       <Header />
       {/* Hero with image slider */}
       <section className="relative h-[70vh] min-h-[500px]">
-        <ImageSlider images={sliderImages} interval={1000} />
+        <ImageSlider images={sliderImages} interval={3000} />
         <div className="absolute inset-0 bg-navy-900/60"></div>
         <div className="absolute inset-0 flex items-center">
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center text-white w-full">
