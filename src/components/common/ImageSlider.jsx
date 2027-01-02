@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 
-const ImageSlider = ({ images, autoPlay = true, interval = 5000 }) => {
+const ImageSlider = ({ images, autoPlay = true, interval = 1000 }) => {
   const [currentIndex, setCurrentIndex] = useState(0)
 
   const nextSlide = () => {

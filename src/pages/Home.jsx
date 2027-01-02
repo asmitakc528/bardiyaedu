@@ -2,8 +2,13 @@ import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import Button from '../components/common/Button'
+import ImageSlider from '../components/common/ImageSlider'
 
-const schoolImage = '/school-award.jpg'
+const sliderImages = [
+  '3.jpg', '4.jpg', '5.jpg', '6.jpg', '7.jpg', '8.jpg', '9.jpg', '10.jpg',
+  '11.jpg', '12.jpg', '13.jpg', '14.jpg', '15.jpg', '16.jpg', '17.jpg',
+  '18.jpg', '19.jpg', '20.webp',
+].map((f) => `/slider/${f}`)
 
 const highlights = [
   { title: 'Quality Education', desc: 'Comprehensive curriculum from Nursery to Class 10.', icon: '🎓' },
@@ -30,26 +35,26 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
-      {/* Hero */}
-      <section
-        className="relative bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${schoolImage})` }}
-      >
+      {/* Hero with image slider */}
+      <section className="relative h-[70vh] min-h-[500px]">
+        <ImageSlider images={sliderImages} interval={1000} />
         <div className="absolute inset-0 bg-navy-900/60"></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center text-white">
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight animate-slide-up text-gold-400">
-            Building Bright Futures Through Quality Education.
-          </h1>
-          <p className="text-lg sm:text-xl text-gold-200 mb-8 max-w-2xl mx-auto animate-fade-in">
-            Providing quality education from Nursery to Class 10.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/admissions">
-              <Button variant="primary">Apply Now</Button>
-            </Link>
-            <Link to="/about">
-              <Button variant="white">Learn More</Button>
-            </Link>
+        <div className="absolute inset-0 flex items-center">
+          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center text-white w-full">
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight animate-slide-up text-gold-400">
+              Building Bright Futures Through Quality Education.
+            </h1>
+            <p className="text-lg sm:text-xl text-gold-200 mb-8 max-w-2xl mx-auto animate-fade-in">
+              Providing quality education from Nursery to Class 10.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link to="/admissions">
+                <Button variant="primary">Apply Now</Button>
+              </Link>
+              <Link to="/about">
+                <Button variant="white">Learn More</Button>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
